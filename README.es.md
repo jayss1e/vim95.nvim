@@ -35,6 +35,8 @@ Si ya usas otro plugin para la barra de estado, las pestañas o el inicio, apág
 
 `:Vim95 start` abre la pantalla de inicio. `:Vim95 night` y `:Vim95 edit` cambian los colores. Al poner otro tema de color, las barras se quitan. Las teclas que ya tenías asignadas antes de `setup()` no se tocan.
 
+Para el escritorio completo está [niri-win95-jp](https://github.com/jayss1e/niri-win95-jp).
+
 ## Créditos
 
 Están en [CREDITS.md](CREDITS.md). Código bajo la GPL-3.0. Este proyecto no tiene relación con Microsoft, NEC ni Neovim.

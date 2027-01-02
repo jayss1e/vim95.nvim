@@ -67,6 +67,8 @@ Keys you have already mapped before `setup()` are left alone. With VimTeX instal
 
 Images are not used inside tmux or over SSH, where the flag is drawn with characters.
 
+For the whole desktop, see [niri-win95-jp](https://github.com/jayss1e/niri-win95-jp).
+
 ## Credits
 
 See [CREDITS.md](CREDITS.md). Code under the GPL-3.0. This project is not affiliated with Microsoft, NEC or Neovim.
